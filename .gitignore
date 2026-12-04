@@ -1,0 +1,27 @@
+#bad files
+.DS_STORE
+.vscode
+
+#cache
+cache/cache.json
+cache/dev.json
+cache/test.js
+cache/
+assets/cache/
+
+#account
+account/accounts.json
+account/user_*.webp
+account/user_*.png
+
+#mudes
+assets/styles/mude.css
+assets/mude
+
+#environments
+assets/styles/environments/*.env
+*.env
+.env
+
+#nonce maker
+nonce-maker.py
