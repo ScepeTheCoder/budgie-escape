@@ -1,5 +1,5 @@
 # budgie-escape
-A game where a man/woman is trying to chase you and your are a budgie so you have to run from him/her. With multiplayer and friend system, it is more fun and enjoyable.
+A game where you have to fly to your owner's house. With multiplayer and friend system, it is more fun and enjoyable.
 
 Embeds: 
 ```html
@@ -29,3 +29,4 @@ Features:
 - Budgie Escape Plus
 - Free source code
 - Offline
+- Infinite Gameplay
